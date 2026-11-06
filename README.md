@@ -4,9 +4,9 @@
 
 **Desenvolvimento de aplicações • APIs e integrações • Engenharia de dados para sistemas**
 
+[![Portfólio](https://img.shields.io/badge/🌐_Meu_Portfólio-7C3AED?style=for-the-badge)](https://eduardo-barbosa-portfolio.pages.dev/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/eduardobdev/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DudssFnx)
-[![São Paulo](https://img.shields.io/badge/S%C3%A3o_Paulo-Brasil-6366F1?style=for-the-badge&logo=googlemaps&logoColor=white)](#sobre-mim)
 
 </div>
 
@@ -17,6 +17,28 @@ Sou **Desenvolvedor Full Stack**, formado em **Análise e Desenvolvimento de Sis
 Na **CK Brasil**, atuei com dados e integrações entre ERP, marketplaces e sistemas internos, além de contribuir com soluções de **CRM** e **Forecast de Compras e Estoque**. Trabalho com **React, TypeScript, Node.js, Python, PostgreSQL e Supabase**.
 
 Atualmente desenvolvo o **MedStudy**, projeto autoral de plataforma educacional full stack, ainda **em desenvolvimento local**.
+
+## 🌐 Meu Portfólio
+
+Desenvolvi meu portfólio profissional para apresentar minha trajetória como **Desenvolvedor Full Stack**, destacando projetos reais, decisões de arquitetura e desafios técnicos.
+
+O site reúne estudos de caso completos, demonstrações interativas, galerias das aplicações e experiências profissionais com sistemas corporativos.
+
+### Projetos apresentados
+
+| Projeto | Descrição |
+| :--- | :--- |
+| [**CK Precifica**](https://eduardo-barbosa-portfolio.pages.dev/projetos/ck-precifica/) | Plataforma de precificação multicanal para e-commerce, com cálculos financeiros, integrações e análise de rentabilidade. |
+| [**LeadFinder**](https://eduardo-barbosa-portfolio.pages.dev/projetos/leadfinder/) | Solução para prospecção comercial, descoberta geográfica de empresas, análise de presença digital e CRM. |
+| [**MedStudy**](https://eduardo-barbosa-portfolio.pages.dev/projetos/medstudy/) | Plataforma educacional voltada a estudantes de Medicina, com ferramentas de estudo, revisão e acompanhamento da aprendizagem. |
+
+<div align="center">
+
+### 🚀 [Explorar meu portfólio completo](https://eduardo-barbosa-portfolio.pages.dev/)
+
+[![Acessar Portfólio](https://img.shields.io/badge/ACESSAR_PORTFÓLIO-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white)](https://eduardo-barbosa-portfolio.pages.dev/)
+
+</div>
 
 ## ⚡ Stack principal
 
