@@ -30,7 +30,9 @@ O site reúne estudos de caso completos, demonstrações interativas, galerias d
 | :--- | :--- |
 | [**CK Precifica**](https://eduardo-barbosa-portfolio.pages.dev/projetos/ck-precifica/) | Plataforma de precificação multicanal para e-commerce, com cálculos financeiros, integrações e análise de rentabilidade. |
 | [**LeadFinder**](https://eduardo-barbosa-portfolio.pages.dev/projetos/leadfinder/) | Solução para prospecção comercial, descoberta geográfica de empresas, análise de presença digital e CRM. |
-| [**MedStudy**](https://eduardo-barbosa-portfolio.pages.dev/projetos/medstudy/) | Plataforma educacional voltada a estudantes de Medicina, com ferramentas de estudo, revisão e acompanhamento da aprendizagem. |
+| [**MedStudy**](https://eduardo-barbosa-portfolio.pages.dev/projetos/medstudy/) | Plataforma educacional voltada a estudantes de Medicina, com ferramentas de estudo, revisão e acompanhamento da 
+aprendizagem. | 
+| [**VOLT Academia**](https://dudssfnx.github.io/volt-academia/) | Site imersivo para academia (marca fictícia) com configurador Monte seu plano e preço ao vivo: [demo](https://dudssfnx.github.io/volt-academia/) · [código](https://github.com/DudssFnx/volt-academia) |
 
 <div align="center">
 
