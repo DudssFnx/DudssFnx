@@ -3,8 +3,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:111827,45:4338CA,100:06B6D4&text=Eduardo%20Barbosa&fontColor=FFFFFF&fontSize=48&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20S%C3%A3o%20Paulo%2C%20Brasil&descAlignY=60&descSize=17" alt="Eduardo Barbosa — Full Stack Developer" />
 
 **Desenvolvimento de aplicações • APIs e integrações • Engenharia de dados para sistemas**
-
-[![Portfólio](https://img.shields.io/badge/🌐_Meu_Portfólio-7C3AED?style=for-the-badge)](https://eduardo-barbosa-portfolio.pages.dev/)
+ [![Portfólio](https://img.shields.io/badge/🌐_Meu_Portfólio-7C3AED?style=for-the-badge)](https://eduardo-barbosa-portfolio.pages.dev/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/eduardobdev/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DudssFnx)
 
@@ -30,8 +29,7 @@ O site reúne estudos de caso completos, demonstrações interativas, galerias d
 | :--- | :--- |
 | [**CK Precifica**](https://eduardo-barbosa-portfolio.pages.dev/projetos/ck-precifica/) | Plataforma de precificação multicanal para e-commerce, com cálculos financeiros, integrações e análise de rentabilidade. |
 | [**LeadFinder**](https://eduardo-barbosa-portfolio.pages.dev/projetos/leadfinder/) | Solução para prospecção comercial, descoberta geográfica de empresas, análise de presença digital e CRM. |
-| [**MedStudy**](https://eduardo-barbosa-portfolio.pages.dev/projetos/medstudy/) | Plataforma educacional voltada a estudantes de Medicina, com ferramentas de estudo, revisão e acompanhamento da 
-aprendizagem. | 
+| [**MedStudy**](https://eduardo-barbosa-portfolio.pages.dev/projetos/medstudy/) | Plataforma educacional voltada a estudantes de Medicina, com ferramentas de estudo, revisão e acompanhamento da  aprendizagem. | 
 | [**VOLT Academia**](https://dudssfnx.github.io/volt-academia/) | Site imersivo para academia (marca fictícia) com configurador Monte seu plano e preço ao vivo: [demo](https://dudssfnx.github.io/volt-academia/) · [código](https://github.com/DudssFnx/volt-academia) |
 
 <div align="center">
