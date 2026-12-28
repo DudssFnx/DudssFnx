@@ -31,6 +31,7 @@ O site reúne estudos de caso completos, demonstrações interativas, galerias d
 | [**LeadFinder**](https://eduardo-barbosa-portfolio.pages.dev/projetos/leadfinder/) | Solução para prospecção comercial, descoberta geográfica de empresas, análise de presença digital e CRM. |
 | [**MedStudy**](https://eduardo-barbosa-portfolio.pages.dev/projetos/medstudy/) | Plataforma educacional voltada a estudantes de Medicina, com ferramentas de estudo, revisão e acompanhamento da  aprendizagem. | 
 | [**VOLT Academia**](https://dudssfnx.github.io/volt-academia/) | Site imersivo para academia (marca fictícia) com configurador Monte seu plano e preço ao vivo: [demo](https://dudssfnx.github.io/volt-academia/) · [código](https://github.com/DudssFnx/volt-academia) |
+| [**MELT Chocolateria**](https://dudssfnx.github.io/melt-chocolateria/) | Site imersivo para chocolateria (marca fictícia) com configurador Monte sua caixa e preço ao vivo: [demo](https://dudssfnx.github.io/melt-chocolateria/) · [código](https://github.com/DudssFnx/melt-chocolateria) |
 
 <div align="center">
 
