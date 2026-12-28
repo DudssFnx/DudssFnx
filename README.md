@@ -32,7 +32,7 @@ O site reúne estudos de caso completos, demonstrações interativas, galerias d
 | [**MedStudy**](https://eduardo-barbosa-portfolio.pages.dev/projetos/medstudy/) | Plataforma educacional voltada a estudantes de Medicina, com ferramentas de estudo, revisão e acompanhamento da  aprendizagem. | 
 | [**VOLT Academia**](https://dudssfnx.github.io/volt-academia/) | Site imersivo para academia (marca fictícia) com configurador Monte seu plano e preço ao vivo: [demo](https://dudssfnx.github.io/volt-academia/) · [código](https://github.com/DudssFnx/volt-academia) |
 | [**MELT Chocolateria**](https://dudssfnx.github.io/melt-chocolateria/) | Site imersivo para chocolateria (marca fictícia) com configurador Monte sua caixa e preço ao vivo: [demo](https://dudssfnx.github.io/melt-chocolateria/) · [código](https://github.com/DudssFnx/melt-chocolateria) |
-| [**ESSENZA Estética**](https://github.com/DudssFnx/essenza-estetica) | ESSENZA Estética — site imersivo para clínica de estética (marca fictícia) com sistema de agendamento funcional, painel da recepção e histórico de alterações: [demo](https://github.com/DudssFnx/essenza-estetica) · [código](https://github.com/DudssFnx/essenza-estetica) |
+| [**ESSENZA Estética**](https://github.com/DudssFnx/essenza-estetica) | ESSENZA Estética — site imersivo para clínica de estética (marca fictícia) com sistema de agendamento funcional, painel da recepção e histórico de alterações: [demo](https://dudssfnx.github.io/essenza-estetica/) · [código](https://github.com/DudssFnx/essenza-estetica) |
 
 <div align="center">
 
