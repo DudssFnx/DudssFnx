@@ -36,6 +36,7 @@ O site reúne estudos de caso completos, demonstrações interativas, galerias d
 | [**Forja Burger**](https://dudssfnx.github.io/forja-burger/) | Site imersivo de hamburgueria (marca fictícia) com Monte seu combo, sacola e pedido pelo WhatsApp: [demo](https://dudssfnx.github.io/forja-burger/) · [código](https://github.com/DudssFnx/forja-burger) |
 | [**Atende IA**](https://atende-ia-6qz6.onrender.com) | Assistente de IA no WhatsApp com agendamento real (function calling e base de conhecimento; negócio fictício de demonstração): [demo](https://atende-ia-6qz6.onrender.com) · [código](https://github.com/DudssFnx/atende-ia) |
 | [**Forja ao Vivo**](https://forja-live.onrender.com) | Central de pedidos em tempo real (WebSocket) da Forja Burger, com pipeline sincronizado entre telas, pedido manual, modo TV e PWA: [demo](https://forja-live.onrender.com) · [código](https://github.com/DudssFnx/forja-live) |
+| [**Engatha**](https://engatha.onrender.com) | SaaS de gestão para pequenos negócios (multi-empresa) com estoque, vendas, compras, financeiro, planos com limites no servidor e cobrança via Stripe: [demo](https://engatha.onrender.com) · [código](https://github.com/DudssFnx/engatha) |
 
 <div align="center">
 
